@@ -1,0 +1,54 @@
+{
+  "script_id": "rainy_night_delivery",
+  "profile": "buggy",
+  "conversation_id": "cd-buggy-rainy_night_delivery-2df7a0",
+  "plan": "- Red Umbrella: Scene 1, Scene 2, Scene 5\n- Mei: Scene 1, Scene 2, Scene 4, Scene 5, Scene 6\n- Old Chen: Scene 2",
+  "handoff_notes": "- Red Umbrella: Scene 1, Scene 2, Scene 5\n- Mei: Scene 1, Sc",
+  "report_text": "[{\"scenes\": [5, 6], \"entity\": \"Red_Umbrella\", \"description\": \"Scene 5 - EXT. RIVERSIDE STREET - NIGHT\\nMei walks along the river carrying the last parcel.\\nShe opens the red umbrella above her head and keeps walking, dry under the red canopy.\\nMEI: Last stop. Then home.\\n\\nScene 6 - INT. APARTMENT - LATE NIGHT\\nMei comes home soaked. Jun is asleep on the couch.\\nShe puts the parcel scanner on the table and turns off the light.\"}]",
+  "issues": [
+    {
+      "scenes": [
+        5,
+        6
+      ],
+      "entity": "Red_Umbrella",
+      "description": "Scene 5 - EXT. RIVERSIDE STREET - NIGHT\nMei walks along the river carrying the last parcel.\nShe opens the red umbrella above her head and keeps walking, dry under the red canopy.\nMEI: Last stop. Then home.\n\nScene 6 - INT. APARTMENT - LATE NIGHT\nMei comes home soaked. Jun is asleep on the couch.\nShe puts the parcel scanner on the table and turns off the light."
+    }
+  ],
+  "followup_answer": "[{\"scenes\": [1, 2], \"entity\": \"Red_Umbrella\", \"description\": \"Scene 1 - EXT. COURIER STATION - DUSK\\nMei clocks in at the courier station. The sky is clear. She picks up a stack of parcels and a handheld scanner.\\n\\nScene 2 - INT. NOODLE SHOP - NIGHT\\nMei delivers a parcel to Old Chen at the noodle shop. Rain starts tapping the window.\\nShe leans the red umbrella against the counter while she signs the receipt.\"}]",
+  "tool_calls": [
+    {
+      "agent": "Supervisor",
+      "name": "list_scenes",
+      "arguments": {},
+      "ok": true,
+      "result_chars": 241,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "search_scenes",
+      "arguments": {
+        "query": "Red_Umbrella"
+      },
+      "ok": true,
+      "result_chars": 841,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "search_scenes",
+      "arguments": {
+        "query": "Mei"
+      },
+      "ok": true,
+      "result_chars": 1323,
+      "error": null
+    }
+  ],
+  "trace_ids": [
+    "a6894b879c914c23b4f7a7eb7cc9927f",
+    "a6894b879c914c23b4f7a7eb7cc9927f"
+  ],
+  "wall_s": 21.453050468000583
+}

@@ -1,0 +1,27 @@
+{
+  "rainy_night_delivery": {
+    "issues": [
+      {
+        "id": "umbrella",
+        "scenes": [
+          2,
+          5
+        ],
+        "entity": "red umbrella",
+        "description": "Mei leaves the red umbrella at the noodle shop in Scene 2, but opens the red umbrella in Scene 5."
+      },
+      {
+        "id": "jun_location",
+        "scenes": [
+          3,
+          4
+        ],
+        "entity": "Jun",
+        "description": "Jun is waiting at the hospital in Scene 3, but answers the phone at his desk in the dispatch office in Scene 4, which is marked CONTINUOUS."
+      }
+    ]
+  },
+  "lantern_festival": {
+    "issues": []
+  }
+}

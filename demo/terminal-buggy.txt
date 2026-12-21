@@ -1,0 +1,35 @@
+Continuity Desk | script=rainy_night_delivery profile=buggy conversation=cd-demo-buggy
+Sentry: forwarding=off (local recording only) | envelopes -> traces/envelopes-demo-buggy.jsonl
+  > Supervisor plans the audit of 'Rainy Night Delivery'
+    [tool] list_scenes({}) -> 241 chars
+    [chat] Supervisor: 648 in / 48 out tokens, 2.6s, tool_calls=-
+  > Handoff notes: 112 chars sent, 60 chars received
+  > Continuity Checker verifies the plan against the script
+    [chat] Continuity Checker: 273 in / 26 out tokens, 2.5s, tool_calls=-
+    [tool] read_scene({"scene_number": "1"}) -> ERROR: invalid arguments: expected 'scene_id'
+    [tool] read_scene({"scene_number": "2"}) -> ERROR: invalid arguments: expected 'scene_id'
+    [tool] read_scene({"scene_number": "5"}) -> ERROR: invalid arguments: expected 'scene_id'
+    [tool] search_scenes({"query": "Red Umbrella"}) -> 841 chars
+    [chat] Continuity Checker: 613 in / 58 out tokens, 4.4s, tool_calls=-
+  > Follow-up: Which scene first shows the red umbrella, and where is it at the end of that scene?
+    [chat] Continuity Checker: 699 in / 58 out tokens, 3.3s, tool_calls=-
+
+=== Supervisor plan ===
+- Red Umbrella: Scene 1, Scene 2, Scene 5
+- Mei: Scene 1, Scene 2, Scene 4, Scene 5, Scene 6
+- Old Chen: Scene 2
+
+=== Notes received by checker (truncated) ===
+- Red Umbrella: Scene 1, Scene 2, Scene 5
+- Mei: Scene 1, Sc
+
+=== Continuity report ===
+[{"scenes": [1, 2], "entity": "Red Umbrella", "description": "Scene 1: Mei picks up a stack of parcels and a handheld scanner. Scene 2: Mei leans the red umbrella against the counter while she signs the receipt."}]
+
+Parsed issues: [{"scenes": [1, 2], "entity": "Red Umbrella", "description": "Scene 1: Mei picks up a stack of parcels and a handheld scanner. Scene 2: Mei leans the red umbrella against the counter while she signs the receipt."}]
+
+=== Follow-up answer ===
+[{"scenes": [1, 2], "entity": "Red Umbrella", "description": "Scene 1: Mei picks up a stack of parcels and a handheld scanner. Scene 2: Mei leans the red umbrella against the counter while she signs the receipt."}]
+
+Tool calls: 5 (3 failed) | wall 12.7s | traces ['5f84cba889914ed3a9d36b0650e628c6', '5f84cba889914ed3a9d36b0650e628c6']
+Result -> results/run-demo-buggy.json

@@ -1,0 +1,84 @@
+{
+  "script_id": "lantern_festival",
+  "profile": "fixed",
+  "conversation_id": "cd-fixed-lantern_festival",
+  "plan": "- Brass key: 1, 2, 4, 5\n- Lin: 1, 2, 4, 5\n- Storage box: 2, 4",
+  "handoff_notes": "- Brass key: 1, 2, 4, 5\n- Lin: 1, 2, 4, 5\n- Storage box: 2, 4",
+  "report_text": "[{\"scenes\": [2, 4], \"entity\": \"Brass key\", \"description\": \"Lin puts the brass key in her apron pocket and carries the candles back to the stall. In Scene 4, Lin reaches into her apron pocket, takes out the brass key and opens the storage box again.\"}]",
+  "issues": [
+    {
+      "scenes": [
+        2,
+        4
+      ],
+      "entity": "Brass key",
+      "description": "Lin puts the brass key in her apron pocket and carries the candles back to the stall. In Scene 4, Lin reaches into her apron pocket, takes out the brass key and opens the storage box again."
+    }
+  ],
+  "followup_answer": "[{\"scenes\": [1], \"entity\": \"red umbrella\", \"description\": \"Scene 1 - EXT. MARKET STREET - AFTERNOON: Lin and Grandma hang paper lanterns along the stall. Grandma gives Lin a small brass key. Lin carries a red umbrella.\"}]",
+  "tool_calls": [
+    {
+      "agent": "Supervisor",
+      "name": "list_scenes",
+      "arguments": {},
+      "ok": true,
+      "result_chars": 186,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "1"
+      },
+      "ok": true,
+      "result_chars": 208,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "2"
+      },
+      "ok": true,
+      "result_chars": 197,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "4"
+      },
+      "ok": true,
+      "result_chars": 188,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "5"
+      },
+      "ok": true,
+      "result_chars": 165,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "search_scenes",
+      "arguments": {
+        "query": "Brass key"
+      },
+      "ok": true,
+      "result_chars": 674,
+      "error": null
+    }
+  ],
+  "trace_ids": [
+    "ffe52ad81872463db9a037374421ba73",
+    "ffe52ad81872463db9a037374421ba73"
+  ],
+  "wall_s": 13.078615057000206
+}

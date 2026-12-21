@@ -1,0 +1,84 @@
+{
+  "script_id": "rainy_night_delivery",
+  "profile": "buggy",
+  "conversation_id": "cd-buggy-rainy_night_delivery",
+  "plan": "- Red Umbrella: Scene 2, Scene 4, Scene 5\n- Mei: Scene 1, Scene 2, Scene 3, Scene 4, Scene 5, Scene 6\n- Old Chen: Scene 2",
+  "handoff_notes": "- Red Umbrella: Scene 2, Scene 4, Scene 5\n- Mei: Scene 1, Sc",
+  "report_text": "[{\"scenes\": [1, 2], \"entity\": \"Red Umbrella\", \"description\": \"Scene 1: Mei picks up a stack of parcels and a handheld scanner. Scene 2: Mei leans the red umbrella against the counter while she signs the receipt.\"}]",
+  "issues": [
+    {
+      "scenes": [
+        1,
+        2
+      ],
+      "entity": "Red Umbrella",
+      "description": "Scene 1: Mei picks up a stack of parcels and a handheld scanner. Scene 2: Mei leans the red umbrella against the counter while she signs the receipt."
+    }
+  ],
+  "followup_answer": "[{\"scenes\": [1, 2], \"entity\": \"Red Umbrella\", \"description\": \"Scene 1: Mei picks up a stack of parcels and a handheld scanner. Scene 2: Mei leans the red umbrella against the counter while she signs the receipt.\"}]",
+  "tool_calls": [
+    {
+      "agent": "Supervisor",
+      "name": "list_scenes",
+      "arguments": {},
+      "ok": true,
+      "result_chars": 241,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "1"
+      },
+      "ok": false,
+      "result_chars": 0,
+      "error": "invalid arguments: expected 'scene_id'"
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "2"
+      },
+      "ok": false,
+      "result_chars": 0,
+      "error": "invalid arguments: expected 'scene_id'"
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "4"
+      },
+      "ok": false,
+      "result_chars": 0,
+      "error": "invalid arguments: expected 'scene_id'"
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "5"
+      },
+      "ok": false,
+      "result_chars": 0,
+      "error": "invalid arguments: expected 'scene_id'"
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "search_scenes",
+      "arguments": {
+        "query": "Red Umbrella"
+      },
+      "ok": true,
+      "result_chars": 841,
+      "error": null
+    }
+  ],
+  "trace_ids": [
+    "c0a7b9c5b9ae44fb9240c5a2eb612daf",
+    "c0a7b9c5b9ae44fb9240c5a2eb612daf"
+  ],
+  "wall_s": 127.6549571459982
+}

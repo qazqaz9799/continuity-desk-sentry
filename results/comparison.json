@@ -1,0 +1,268 @@
+[
+  {
+    "envelope_file": "traces/envelopes-buggy-rainy_night_delivery.jsonl",
+    "trace_ids": [
+      "cf668babc3444e58bb71677f3862d5c5"
+    ],
+    "conversation_ids": [
+      "cd-buggy-rainy_night_delivery"
+    ],
+    "segments": [
+      "continuity.supervise",
+      "continuity.check"
+    ],
+    "agent_runs": 3,
+    "model_calls": 4,
+    "input_tokens": 2233,
+    "output_tokens": 190,
+    "cached_input_tokens": 1842,
+    "model_time_s": 14.4,
+    "tool_calls": 5,
+    "tool_errors": 3,
+    "tool_errors_by_tool": {
+      "read_scene": 3
+    },
+    "tool_result_chars": 1217,
+    "evidence_seen_by_agent": {
+      "left her own behind": false
+    },
+    "handoffs": [
+      {
+        "sent_chars": 112,
+        "received_chars": 60,
+        "truncated": true
+      }
+    ],
+    "wall_s": 14.4,
+    "cost_usd": 0.0,
+    "total_tokens": 2423,
+    "issues": [
+      {
+        "scenes": [
+          1,
+          2
+        ],
+        "entity": "Red Umbrella",
+        "description": "Scene 1: Mei picks up a stack of parcels and a handheld scanner. Scene 2: Mei leans the red umbrella against the counter while she signs the receipt."
+      }
+    ],
+    "report_text": "[{\"scenes\": [1, 2], \"entity\": \"Red Umbrella\", \"description\": \"Scene 1: Mei picks up a stack of parcels and a handheld scanner. Scene 2: Mei leans the red umbrella against the counter while she signs the receipt.\"}]",
+    "profile": "buggy",
+    "script": "rainy_night_delivery",
+    "score": {
+      "expected": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "reported": [
+        [
+          1,
+          2
+        ]
+      ],
+      "true_positives": 0,
+      "false_positives": 1,
+      "missed": 2,
+      "recall": 0.0
+    }
+  },
+  {
+    "envelope_file": "traces/envelopes-fixed-rainy_night_delivery.jsonl",
+    "trace_ids": [
+      "41f461772c874ed585d04daf481ea4ae"
+    ],
+    "conversation_ids": [
+      "cd-fixed-rainy_night_delivery"
+    ],
+    "segments": [
+      "continuity.supervise",
+      "continuity.check"
+    ],
+    "agent_runs": 3,
+    "model_calls": 4,
+    "input_tokens": 2912,
+    "output_tokens": 236,
+    "cached_input_tokens": 2274,
+    "model_time_s": 15.88,
+    "tool_calls": 7,
+    "tool_errors": 0,
+    "tool_errors_by_tool": {},
+    "tool_result_chars": 2278,
+    "evidence_seen_by_agent": {
+      "left her own behind": true
+    },
+    "handoffs": [
+      {
+        "sent_chars": 112,
+        "received_chars": 112,
+        "truncated": false
+      }
+    ],
+    "wall_s": 15.89,
+    "cost_usd": 0.0,
+    "total_tokens": 3148,
+    "issues": [
+      {
+        "scenes": [
+          2,
+          5
+        ],
+        "entity": "Red Umbrella",
+        "description": "(CUTAWAY: the noodle shop counter. The red umbrella is still leaning against it. The umbrella Mei carried out was Old Chen's identical spare; she left her own behind.)"
+      }
+    ],
+    "report_text": "[{\"scenes\": [2, 5], \"entity\": \"Red Umbrella\", \"description\": \"(CUTAWAY: the noodle shop counter. The red umbrella is still leaning against it. The umbrella Mei carried out was Old Chen's identical spare; she left her own behind.)\"}]",
+    "profile": "fixed",
+    "script": "rainy_night_delivery",
+    "score": {
+      "expected": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "reported": [
+        [
+          2,
+          5
+        ]
+      ],
+      "true_positives": 1,
+      "false_positives": 0,
+      "missed": 1,
+      "recall": 0.5
+    }
+  },
+  {
+    "envelope_file": "traces/envelopes-buggy-lantern_festival.jsonl",
+    "trace_ids": [
+      "c9982fb8f4384e7284100c196242e254"
+    ],
+    "conversation_ids": [
+      "cd-buggy-lantern_festival"
+    ],
+    "segments": [
+      "continuity.supervise",
+      "continuity.check"
+    ],
+    "agent_runs": 3,
+    "model_calls": 4,
+    "input_tokens": 2080,
+    "output_tokens": 234,
+    "cached_input_tokens": 1680,
+    "model_time_s": 14.29,
+    "tool_calls": 6,
+    "tool_errors": 4,
+    "tool_errors_by_tool": {
+      "read_scene": 4
+    },
+    "tool_result_chars": 1130,
+    "evidence_seen_by_agent": {},
+    "handoffs": [
+      {
+        "sent_chars": 61,
+        "received_chars": 60,
+        "truncated": true
+      }
+    ],
+    "wall_s": 14.29,
+    "cost_usd": 0.0,
+    "total_tokens": 2314,
+    "issues": [
+      {
+        "scenes": [
+          1,
+          2
+        ],
+        "entity": "Brass key",
+        "description": "Scene 1 - EXT. MARKET STREET - AFTERNOON\nGRANDMA: This opens the storage box with the festival candles. Don't lose it.\nScene 2 - INT. STORAGE ROOM - EVENING\nLin unlocks the storage box with the brass key and carries the candles back to the stall."
+      }
+    ],
+    "report_text": "[{\"scenes\": [1, 2], \"entity\": \"Brass key\", \"description\": \"Scene 1 - EXT. MARKET STREET - AFTERNOON\\nGRANDMA: This opens the storage box with the festival candles. Don't lose it.\\nScene 2 - INT. STORAGE ROOM - EVENING\\nLin unlocks the storage box with the brass key and carries the candles back to the stall.\"}]",
+    "profile": "buggy",
+    "script": "lantern_festival",
+    "score": {
+      "expected": [],
+      "reported": [
+        [
+          1,
+          2
+        ]
+      ],
+      "true_positives": 0,
+      "false_positives": 1,
+      "missed": 0,
+      "recall": null
+    }
+  },
+  {
+    "envelope_file": "traces/envelopes-fixed-lantern_festival.jsonl",
+    "trace_ids": [
+      "ffe52ad81872463db9a037374421ba73"
+    ],
+    "conversation_ids": [
+      "cd-fixed-lantern_festival"
+    ],
+    "segments": [
+      "continuity.supervise",
+      "continuity.check"
+    ],
+    "agent_runs": 3,
+    "model_calls": 4,
+    "input_tokens": 2330,
+    "output_tokens": 199,
+    "cached_input_tokens": 1842,
+    "model_time_s": 13.08,
+    "tool_calls": 6,
+    "tool_errors": 0,
+    "tool_errors_by_tool": {},
+    "tool_result_chars": 1618,
+    "evidence_seen_by_agent": {},
+    "handoffs": [
+      {
+        "sent_chars": 61,
+        "received_chars": 61,
+        "truncated": false
+      }
+    ],
+    "wall_s": 13.08,
+    "cost_usd": 0.0,
+    "total_tokens": 2529,
+    "issues": [
+      {
+        "scenes": [
+          2,
+          4
+        ],
+        "entity": "Brass key",
+        "description": "Lin puts the brass key in her apron pocket and carries the candles back to the stall. In Scene 4, Lin reaches into her apron pocket, takes out the brass key and opens the storage box again."
+      }
+    ],
+    "report_text": "[{\"scenes\": [2, 4], \"entity\": \"Brass key\", \"description\": \"Lin puts the brass key in her apron pocket and carries the candles back to the stall. In Scene 4, Lin reaches into her apron pocket, takes out the brass key and opens the storage box again.\"}]",
+    "profile": "fixed",
+    "script": "lantern_festival",
+    "score": {
+      "expected": [],
+      "reported": [
+        [
+          2,
+          4
+        ]
+      ],
+      "true_positives": 0,
+      "false_positives": 1,
+      "missed": 0,
+      "recall": null
+    }
+  }
+]

@@ -1,0 +1,18 @@
+.venv/
+vendor/
+models/
+__pycache__/
+*.pyc
+.pytest_cache/
+traces/envelopes-probe.jsonl
+demo/frames/
+demo/concat.txt
+
+# secrets / local env
+.env
+*.env
+*.secret*
+node_modules/
+venv/
+*.log
+.DS_Store

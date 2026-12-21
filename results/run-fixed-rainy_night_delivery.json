@@ -1,0 +1,84 @@
+{
+  "script_id": "rainy_night_delivery",
+  "profile": "fixed",
+  "conversation_id": "cd-fixed-rainy_night_delivery",
+  "plan": "- Red Umbrella: 1, 2, 4, 5\n- Mei: 1, 2, 3, 4, 5, 6\n- Old Chen: 2",
+  "handoff_notes": "- Red Umbrella: 1, 2, 4, 5\n- Mei: 1, 2, 3, 4, 5, 6\n- Old Chen: 2",
+  "report_text": "[{\"scenes\": [2, 5], \"entity\": \"Red Umbrella\", \"description\": \"(CUTAWAY: the noodle shop counter. The red umbrella is still leaning against it. The umbrella Mei carried out was Old Chen's identical spare; she left her own behind.)\"}]",
+  "issues": [
+    {
+      "scenes": [
+        2,
+        5
+      ],
+      "entity": "Red Umbrella",
+      "description": "(CUTAWAY: the noodle shop counter. The red umbrella is still leaning against it. The umbrella Mei carried out was Old Chen's identical spare; she left her own behind.)"
+    }
+  ],
+  "followup_answer": "[{\"scenes\": [1, 2], \"entity\": \"Red Umbrella\", \"description\": \"Scene 1 - EXT. COURIER STATION - DUSK: JUN (on radio): Weather says rain after nine. Take the red umbrella from the locker.\\nScene 2 - INT. NOODLE SHOP - NIGHT: She leans the red umbrella against the counter while she signs the receipt.\"}]",
+  "tool_calls": [
+    {
+      "agent": "Supervisor",
+      "name": "list_scenes",
+      "arguments": {},
+      "ok": true,
+      "result_chars": 241,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "1"
+      },
+      "ok": true,
+      "result_chars": 264,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "2"
+      },
+      "ok": true,
+      "result_chars": 482,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "4"
+      },
+      "ok": true,
+      "result_chars": 230,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "5"
+      },
+      "ok": true,
+      "result_chars": 249,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "search_scenes",
+      "arguments": {
+        "query": "Red Umbrella"
+      },
+      "ok": true,
+      "result_chars": 658,
+      "error": null
+    }
+  ],
+  "trace_ids": [
+    "a8e2ccbcb50448a689f612573413c2dd",
+    "a8e2ccbcb50448a689f612573413c2dd"
+  ],
+  "wall_s": 655.6913527729994
+}

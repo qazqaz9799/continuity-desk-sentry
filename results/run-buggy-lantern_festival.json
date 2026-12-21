@@ -1,0 +1,84 @@
+{
+  "script_id": "lantern_festival",
+  "profile": "buggy",
+  "conversation_id": "cd-buggy-lantern_festival",
+  "plan": "- Brass key: 1, 2, 4, 5\n- Lin: 1, 2, 4, 5\n- Storage box: 2, 4",
+  "handoff_notes": "- Brass key: 1, 2, 4, 5\n- Lin: 1, 2, 4, 5\n- Storage box: 2, ",
+  "report_text": "[{\"scenes\": [1, 2], \"entity\": \"Brass key\", \"description\": \"Scene 1 - EXT. MARKET STREET - AFTERNOON\\nGRANDMA: This opens the storage box with the festival candles. Don't lose it.\\nScene 2 - INT. STORAGE ROOM - EVENING\\nLin unlocks the storage box with the brass key and carries the candles back to the stall.\"}]",
+  "issues": [
+    {
+      "scenes": [
+        1,
+        2
+      ],
+      "entity": "Brass key",
+      "description": "Scene 1 - EXT. MARKET STREET - AFTERNOON\nGRANDMA: This opens the storage box with the festival candles. Don't lose it.\nScene 2 - INT. STORAGE ROOM - EVENING\nLin unlocks the storage box with the brass key and carries the candles back to the stall."
+    }
+  ],
+  "followup_answer": "[{\"scenes\": [1, 2], \"entity\": \"Red umbrella\", \"description\": \"Scene 1 - INT. MARKET STREET - AFTERNOON\\nLin carries a red umbrella. She stops to talk to Grandma.\\nScene 2 - EXT. MARKET STREET - AFTERNOON\\nLin leaves the market with a red umbrella.\"]}]",
+  "tool_calls": [
+    {
+      "agent": "Supervisor",
+      "name": "list_scenes",
+      "arguments": {},
+      "ok": true,
+      "result_chars": 186,
+      "error": null
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "1"
+      },
+      "ok": false,
+      "result_chars": 0,
+      "error": "invalid arguments: expected 'scene_id'"
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "2"
+      },
+      "ok": false,
+      "result_chars": 0,
+      "error": "invalid arguments: expected 'scene_id'"
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "4"
+      },
+      "ok": false,
+      "result_chars": 0,
+      "error": "invalid arguments: expected 'scene_id'"
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "read_scene",
+      "arguments": {
+        "scene_number": "5"
+      },
+      "ok": false,
+      "result_chars": 0,
+      "error": "invalid arguments: expected 'scene_id'"
+    },
+    {
+      "agent": "Continuity Checker",
+      "name": "search_scenes",
+      "arguments": {
+        "query": "Brass key"
+      },
+      "ok": true,
+      "result_chars": 764,
+      "error": null
+    }
+  ],
+  "trace_ids": [
+    "c9982fb8f4384e7284100c196242e254",
+    "c9982fb8f4384e7284100c196242e254"
+  ],
+  "wall_s": 14.291101860999333
+}
